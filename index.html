@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AccuFlow - Home</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous">
+    </script>
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Agar footer selalu di bawah */
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* LOADER */
+        .bg-loader {
+            background: #fff;
+            position: fixed;
+            z-index: 9999;
+            width: 100%;
+            height: 100%;
+        }
+
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #060543;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        @keyframes spin {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        /* SOCIAL MEDIA */
+        .medsos {
+            background: #060543;
+            padding: 10px 0;
+        }
+
+        .medsos ul {
+            list-style: none;
+            text-align: right;
+            padding-right: 30px;
+        }
+
+        .medsos ul li {
+            display: inline-block;
+            margin-left: 10px;
+        }
+
+        .medsos ul li a {
+            color: #fff;
+            font-size: 18px;
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        /* HEADER */
+        header {
+            padding: 20px 0;
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            float: left;
+            color: #060543;
+        }
+
+        header h1 a {
+            color: #060543;
+            text-decoration: none;
+        }
+
+        .navbar {
+            float: right;
+            list-style: none;
+        }
+
+        .navbar li {
+            display: inline-block;
+            margin-left: 20px;
+        }
+
+        .navbar li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .navbar li.active a,
+        .navbar li a:hover {
+            color: #060543;
+        }
+
+        header::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        /* BANNER */
+        .banner {
+            height: 300px;
+            background: url('//images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1200&q=60') no-repeat center center;
+            background-size: cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .banner h2 {
+            color: #fff;
+            background: rgba(0,0,0,0.5);
+            padding: 15px 25px;
+            border-radius: 5px;
+        }
+
+        /* FOOTER Fix — selalu di bawah */
+        footer {
+            background: #222;
+            padding: 20px 0;
+            text-align: center;
+            color: #fff;
+            margin-top: auto; /* INI YANG MENDORONG FOOTER KE BAWAH */
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            header h1, .navbar {
+                float: none;
+                text-align: center;
+            }
+
+            .navbar li {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div class="bg-loader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- TOP SOCIAL MEDIA -->
+    <div class="medsos">
+        <div class="container">
+            <ul>
+                <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1><a href="index.html">AccuFlow</a></h1>
+            <ul class="navbar">
+                <li class="active"><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="service.html">SERVICE</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner">
+        <h2>Selamat Datang di Website Kami</h2>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <small>&copy; 2025 - AccuFlow. All Rights Reserved.</small>
+        </div>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+            $(".bg-loader").hide();
+        });
+    </script>
+
+</body>
+</html>
